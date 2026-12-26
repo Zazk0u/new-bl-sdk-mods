@@ -37,7 +37,7 @@ var protected transient WillowWeapon _CachedOverrideWeapon;
 var protected transient float _CachedDistanceSQFromInstigator;
 var protected transient float _CachedProjectilePerShotMultiplier;
 
-protected function ApplyBehaviorToContext(Object ContextObject, out BehaviorKernelInfo KernelInfo, Object SelfObject, Object MyInstigatorObject, Object OtherEventParticipantObject, BehaviorParameters EventData)
+protected function ApplyBehaviorToContext(Object ContextObject, out BehaviorKernelInfo KernelInfo, Object SelfObject, Object MyInstigatorObject, Object OtherEventParticipantObject, BehaviorParameters EventData) // WorldBody is used as the SelfObject for a FiringModeDefinition's behaviors.
 {
     local Object OverrideContextObject, HitContextObject;
     local ExplosionDefinition ExplosionDefinition;
