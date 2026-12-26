@@ -9,3 +9,5 @@ Initial Release.
 Behavior Script Documentations:<br/>
 https://github.com/Zazk0u/new-bl-sdk-mods/tree/main/zazk_ue_behaviors/script_documentations/bl2<br/>
 https://github.com/Zazk0u/new-bl-sdk-mods/tree/main/zazk_ue_behaviors/script_documentations/tps<br/>
+
+![Alt text](thumbnail.png))
