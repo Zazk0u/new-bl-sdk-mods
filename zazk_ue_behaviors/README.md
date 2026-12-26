@@ -8,7 +8,7 @@ https://github.com/Zazk0u/new-bl-sdk-mods/tree/main/zazk_ue_behaviors/script_doc
 https://github.com/Zazk0u/new-bl-sdk-mods/tree/main/zazk_ue_behaviors/script_documentations/tps<br/>
 
 Installation:<br/>
-Export the zip's content into your sdk mod folder, make sure to not endup with sdk_mods/zazk_ue_behaviors/zazk_ue_behaviors.
+Export the zip's content into your sdk mod folder, make sure to not endup with sdk_mods/zazk_ue_behaviors/zazk_ue_behaviors/.
 
 ### v1.0
 Initial Release.
