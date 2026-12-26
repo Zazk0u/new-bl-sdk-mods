@@ -3,4 +3,4 @@ pyproject_url: https://raw.githubusercontent.com/Zazk0u/new-bl-sdk-mods/refs/hea
 ---
 
 Installation:<br/>
-Export the zip's content into your sdk mod folder, mods won't launch otherwise.
+Export the zip's content into your sdk mod folder, the mod won't launch otherwise.
