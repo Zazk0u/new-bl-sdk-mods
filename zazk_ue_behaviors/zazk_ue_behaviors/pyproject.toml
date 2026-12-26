@@ -1,0 +1,15 @@
+[project]
+name = "zazk_ue_behaviors"
+version = "1"
+authors = [{ name = "Zazk0u" }]
+description = """A mod for modders which add new native BehaviorBase to BL2 and TPS."""
+
+[project.urls]
+Repository = "https://github.com/Zazk0u/new-bl-sdk-mods"
+Changelog = "https://github.com/Zazk0u/new-bl-sdk-mods/tree/main/zazk_ue_behaviors"
+
+[tool.sdkmod]
+license = {name = "GPL3", url = "https://choosealicense.com/licenses/gpl-3.0/" }
+name = "Zazk UE Behaviors"
+download = "https://raw.githubusercontent.com/Zazk0u/new-bl-sdk-mods/refs/heads/main/zazk_ue_behaviors/zazk_ue_behaviors.sdkmod"
+supported_games = ["BL2, TPS"]
