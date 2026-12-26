@@ -3,6 +3,9 @@ A mod for modders which add new native BehaviorBase to BL2 and TPS.<br/>
 Made using ZetaDaemon's Willow Package Builder:<br/>
 https://github.com/ZetaDaemon/willow-package-builder/tree/main
 
+Installation:
+Export the zip's content into your sdk mod folder.
+
 ### v1.0
 Initial Release.
 
