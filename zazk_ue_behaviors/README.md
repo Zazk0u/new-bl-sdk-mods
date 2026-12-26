@@ -11,3 +11,4 @@ https://github.com/Zazk0u/new-bl-sdk-mods/tree/main/zazk_ue_behaviors/script_doc
 https://github.com/Zazk0u/new-bl-sdk-mods/tree/main/zazk_ue_behaviors/script_documentations/tps<br/>
 
 ![Alt text](thumbnail.png)
+![Alt text](thumbnail_2.png)
