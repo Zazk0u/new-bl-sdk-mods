@@ -2,7 +2,7 @@
 class Behavior_ExplodeFromWorldBody extends Behavior_Explode; // ZazkBehaviorFramework.Default__Behavior_ExplodeFromWorldBody
 // This is designed to be used for FiringModeDefinition.
 // WorldBody is used as the SelfObject for a FiringModeDefinition's behaviors.
-// It make status effect damage, status effect chance and radius values use the weapon which fired the bullet instead of the player's mainhand weapon, which break on salvador, this behavior fix that.
+// This make status effect damage, status effect chance and radius values use the weapon which fired the bullet instead of the player's mainhand weapon, which would break on salvador.
 // Also has a new features like distance scaling and projectile count scaling.
 
 struct BehaviorExplodeFromFiringModeDefinitionDistanceData
