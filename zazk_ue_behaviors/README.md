@@ -1,6 +1,6 @@
 # Zazk UE Behaviors
 A modder mod which add new native BehaviorBase for BL2 and TPS.
-MAde using ZetaDaemon's Willow Package Builder:
+Made using ZetaDaemon's Willow Package Builder:<br/>
 https://github.com/ZetaDaemon/willow-package-builder/tree/main
 
 ### v1.0
