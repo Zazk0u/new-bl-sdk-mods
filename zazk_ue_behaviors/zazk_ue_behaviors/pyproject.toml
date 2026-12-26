@@ -12,4 +12,4 @@ Changelog = "https://github.com/Zazk0u/new-bl-sdk-mods/tree/main/zazk_ue_behavio
 license = {name = "GPL3", url = "https://choosealicense.com/licenses/gpl-3.0/" }
 name = "Zazk UE Behaviors"
 download = "https://raw.githubusercontent.com/Zazk0u/new-bl-sdk-mods/refs/heads/main/zazk_ue_behaviors/zazk_ue_behaviors.zip"
-supported_games = ["BL2, TPS"]
+supported_games = ["BL2", "TPS"]
