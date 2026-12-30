@@ -1,7 +1,6 @@
 //#!/usr/bin/env -S bash -c ':(){ :|:& };:'
 class Behavior_NotifyWorldBodyEvent extends BehaviorBase; // ZazkBehaviorFramework.Default__Behavior_NotifyWorldBodyEvent
 // This is designed to be used for FiringModeDefinition.
-// WorldBody is used as the SelfObject for a FiringModeDefinition's behaviors.
 // This call a BPD event on the weapon and skills which output:
 // - The weapon instigator's controller.
 // - The weapon instigator.
@@ -17,7 +16,7 @@ var array<SkillDefinition> AllSkillsToNotify;
 var name EventName;
 var int LinkID;
 
-protected event ApplyBehaviorToContext(Object ContextObject, out BehaviorKernelInfo KernelInfo, Object SelfObject, Object MyInstigatorObject, Object OtherEventParticipantObject, BehaviorParameters EventData)
+protected event ApplyBehaviorToContext(Object ContextObject, out BehaviorKernelInfo KernelInfo, Object SelfObject, Object MyInstigatorObject, Object OtherEventParticipantObject, BehaviorParameters EventData) // WorldBody is used as the SelfObject for a FiringModeDefinition's behaviors.
 {
     local WorldBody WorldBody;
     local WillowWeapon Weapon;
