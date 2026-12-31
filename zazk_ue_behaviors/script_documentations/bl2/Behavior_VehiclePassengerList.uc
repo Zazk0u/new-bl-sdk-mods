@@ -35,5 +35,5 @@ protected event ApplyBehaviorToContext(Object ContextObject, out BehaviorKernelI
 
 defaultproperties
 {
-    IterationBPDEventName='CE_OnBehaviorVehiclePassengerListIteration'
+    IterationBPDEventName='ME_OnBehaviorVehiclePassengerListIteration'
 }

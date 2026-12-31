@@ -34,6 +34,6 @@ protected event ApplyBehaviorToContext(Object ContextObject, out BehaviorKernelI
 
 defaultproperties
 {
-    IterationBPDEventName='CE_OnBehaviorSkillListIteration'
+    IterationBPDEventName='ME_OnBehaviorSkillListIteration'
     SkillClass=class'Skill'
 }

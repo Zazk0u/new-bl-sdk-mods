@@ -101,5 +101,5 @@ protected function GetAllParametersForBPDEvent(out BehaviorKernelInfo KernelInfo
 
 defaultproperties
 {
-    IterationBPDEventName='CE_OnBehaviorObjectListIteration'
+    IterationBPDEventName='ME_OnBehaviorObjectListIteration'
 }
