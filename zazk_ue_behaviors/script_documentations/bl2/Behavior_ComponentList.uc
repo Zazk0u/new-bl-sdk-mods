@@ -30,5 +30,5 @@ protected event ApplyBehaviorToContext(Object ContextObject, out BehaviorKernelI
 defaultproperties
 {
     ComponentClass=class'Engine.ActorComponent'
-    IterationBPDEventName='CE_OnBehaviorComponentListIteration'
+    IterationBPDEventName='ME_OnBehaviorComponentListIteration'
 }

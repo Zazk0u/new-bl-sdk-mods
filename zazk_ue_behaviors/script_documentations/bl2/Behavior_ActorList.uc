@@ -182,5 +182,5 @@ defaultproperties
     ActorClass=Class'Engine.Pawn'
     SearchRadius=(BaseValueConstant=512.000000)
     RequiredAllegiance=OPINION_Any
-    IterationBPDEventName='CE_OnBehaviorActorListIteration'
+    IterationBPDEventName='ME_OnBehaviorActorListIteration'
 }

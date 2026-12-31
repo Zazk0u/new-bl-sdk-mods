@@ -29,5 +29,5 @@ protected event ApplyBehaviorToContext(Object ContextObject, out BehaviorKernelI
 defaultproperties
 {
     ActorClass=Class'Engine.Actor'
-    IterationBPDEventName='CE_OnBehaviorAttachedActorListIteration'
+    IterationBPDEventName='ME_OnBehaviorAttachedActorListIteration'
 }

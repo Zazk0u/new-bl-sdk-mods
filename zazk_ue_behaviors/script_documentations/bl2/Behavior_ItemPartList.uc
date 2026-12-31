@@ -29,5 +29,5 @@ protected event ApplyBehaviorToContext(Object ContextObject, out BehaviorKernelI
 
 defaultproperties
 {
-    IterationBPDEventName='CE_OnBehaviorItemPartListIteration'
+    IterationBPDEventName='ME_OnBehaviorItemPartListIteration'
 }
