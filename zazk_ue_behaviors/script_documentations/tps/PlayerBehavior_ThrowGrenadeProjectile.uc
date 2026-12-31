@@ -65,6 +65,6 @@ defaultproperties
     bConsumeResource=(BaseValueConstant=1.000000)
     bSpawnFromLeftHand=true
     bNotifyGrenadeProjectileThrowSkillsEvent=true
-    GrenadeProjectileThrowSkillsEventName='CE_OnGrenadeProjectileThrow'
+    GrenadeProjectileThrowSkillsEventName='ME_OnGrenadeProjectileThrow'
     //Output[0] = Spawned Grenade (WillowProjectile)
 }

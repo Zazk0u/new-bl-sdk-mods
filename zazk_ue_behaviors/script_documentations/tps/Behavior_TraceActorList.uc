@@ -69,7 +69,7 @@ protected event ApplyBehaviorToContext(Object ContextObject, out BehaviorKernelI
 defaultproperties
 {
     ActorClass=Class'Engine.Actor'
-    IterationBPDEventName='CE_OnBehaviorTraceActorListIteration'
+    IterationBPDEventName='ME_OnBehaviorTraceActorListIteration'
     Context=(bSupportsDefaultOutputLink=0)
     //OutputLinks[0]=(LinkId=0,LinkDesc="Hit Actor")
     //OutputLinks[1]=(LinkId=1,LinkDesc="Hit Nothing")
