@@ -77,5 +77,5 @@ defaultproperties
 {
     ListType=ILT_AllInventories
     InventoryClass=Class'Engine.Inventory'
-    IterationBPDEventName='CE_OnBehaviorInventoryListIteration'
+    IterationBPDEventName='ME_OnBehaviorInventoryListIteration'
 }

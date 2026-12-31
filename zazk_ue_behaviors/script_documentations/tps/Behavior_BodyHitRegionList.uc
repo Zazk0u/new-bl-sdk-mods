@@ -31,5 +31,5 @@ protected event ApplyBehaviorToContext(Object ContextObject, out BehaviorKernelI
 
 defaultproperties
 {
-    IterationBPDEventName='CE_OnBehaviorBodyHitRegionListIteration'
+    IterationBPDEventName='ME_OnBehaviorBodyHitRegionListIteration'
 }

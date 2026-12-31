@@ -78,6 +78,6 @@ function GetParameters(WorldBody WorldBody, Weapon Weapon, Pawn Instigator, Cont
 
 defaultproperties
 {
-    EventName="CE_OnWorldBodyEvent"
+    EventName="ME_OnWorldBodyEvent"
     LinkID=0
 }
